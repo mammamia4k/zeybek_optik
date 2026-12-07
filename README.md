@@ -1,18 +1,16 @@
-# [DÜKKAN ADI] Optik – Web Sitesi
+# Modern Zeybek Optik – Web Sitesi
 
-Tek sayfalık, statik (HTML + CSS) optik dükkanı tanıtım sitesi. Ödeme veya veritabanı yok.
+Pamukkale/Denizli'deki Modern Zeybek Optik için tek sayfalık, statik (HTML + CSS) tanıtım sitesi. Ödeme veya veritabanı yok.
 
 ## Dosyalar
-- `index.html` – sayfa (Ana Sayfa, Hizmetler, Hakkımızda, İletişim)
+- `index.html` – sayfa (Ana Sayfa, Hizmetler, Hakkımızda, İletişim + canlı Google Haritası)
 - `style.css` – stiller (renkler en üstteki `:root` içinde)
-- `images/dukkan.jpg` – dükkan fotoğrafı (kendiniz ekleyin)
+- `images/hero.jpg` – üst bölümün arka plan görseli (**geçici**)
+- `images/dukkan.jpg` – hakkımızda görseli (**geçici**)
 
-## Doldurulacak yerler
-`index.html` içinde köşeli parantezli alanları değiştirin:
-`[DÜKKAN ADI]`, `[TELEFON]`, `[E-POSTA]`, `[ADRES]`, `[SAAT]`, hakkımızda metni.
-Telefon linklerindeki `tel:+90XXXXXXXXXX` ve e-posta linkindeki `mailto:` adresini de güncelleyin.
-
-Harita: Google Haritalar'da dükkanı bulun → Paylaş → Harita yerleştir → çıkan `src` adresini `iframe` içine yapıştırın.
+## Değiştirilecekler
+- `images/hero.jpg` ve `images/dukkan.jpg` yerine gerçek dükkan/gözlük fotoğraflarını aynı adla koyun.
+- `index.html` içindeki `[DÜKKANINIZI ANLATAN 1–2 CÜMLE]` alanını doldurun.
 
 ## Yayınlama (GitHub Pages)
 Repo → Settings → Pages → Branch: `main`, klasör: `/ (root)` → Save.
