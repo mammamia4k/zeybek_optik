@@ -12,7 +12,7 @@ Pamukkale/Denizli'deki Modern Zeybek Optik için tek sayfalık, statik (HTML + C
 - `images/og-image.jpg` – WhatsApp/Facebook paylaşım önizlemesi (1200×630)
 
 ## Yayından önce yapılacaklar
-Site adresi: **https://mammamia4k.github.io/optik-site/** (index.html, robots.txt ve sitemap.xml içinde bu adres kullanılıyor; kendi alan adına geçerseniz bu dosyalarda güncelleyin).
+Site adresi: **https://mammamia4k.github.io/zeybek_optik/** (index.html, robots.txt ve sitemap.xml içinde bu adres kullanılıyor; kendi alan adına geçerseniz bu dosyalarda güncelleyin).
 
 1. Gerçek fotoğrafları koyun: `images/hero.jpg` ve `images/dukkan.jpg` (aynı adla). WebP sürümlerini de yenileyin ya da silip `index.html`/`style.css` içindeki `.webp` satırlarını kaldırın.
 2. Hakkımızda bölümündeki `[DÜKKANINIZI ANLATAN 1–2 CÜMLE]` alanını doldurun.
