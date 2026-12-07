@@ -1,11 +1,11 @@
 :root {
-  --blue: #3533CD;
-  --blue-dark: #26249A;
-  --light: #A9A8FF;
-  --tint: #EFEFFC;
-  --ink: #000000;
-  --gradient: linear-gradient(90deg, #000000, #3533CD);
-  --muted: #3A3A5C;
+  --blue: #026773;
+  --blue-dark: #092C4E;
+  --light: #7FE3DC;
+  --tint: #E6F5F4;
+  --ink: #092C4E;
+  --gradient: linear-gradient(90deg, #00A49B, #026773, #092C4E);
+  --muted: #33505C;
 }
 
 * { box-sizing: border-box; }
@@ -43,7 +43,7 @@ img { max-width: 100%; }
 /* Hero: arka planı kaplayan fotoğraf */
 .hero {
   min-height: 760px; display: flex; flex-direction: column; color: #fff;
-  background-image: linear-gradient(90deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.5) 55%, rgba(53,51,205,.25) 100%), url("images/hero.jpg");
+  background-image: linear-gradient(90deg, rgba(9,44,78,.9) 0%, rgba(2,103,115,.55) 55%, rgba(0,164,155,.25) 100%), url("images/hero.jpg");
   background-size: cover; background-position: center;
 }
 .header-inner { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 24px; padding-bottom: 24px; }
@@ -59,13 +59,13 @@ img { max-width: 100%; }
 .hero-text { max-width: 640px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
 .pill { padding: 8px 16px; border-radius: 999px; background: var(--blue); color: #fff; font-size: 14px; font-weight: 600; }
 .hero h1 { font-size: clamp(44px, 7vw, 72px); line-height: 1.02; font-weight: 800; letter-spacing: -0.02em; }
-.hero-lead { font-size: 19px; color: #E8E8FF; max-width: 520px; }
+.hero-lead { font-size: 19px; color: #D9F2F0; max-width: 520px; }
 
 /* Bilgi kartları */
 .info-cards { margin-top: -64px; position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
 .info-card { border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 6px; }
 .info-card.grad { background: var(--gradient); color: #fff; }
-.info-card.grad p { color: #E3E3FF; }
+.info-card.grad p { color: #D9F2F0; }
 .info-card.outline { background: #fff; border: 2px solid var(--blue); }
 .info-card.grad a { color: #fff; font-size: 20px; font-weight: 600; text-decoration: none; }
 
@@ -81,7 +81,7 @@ img { max-width: 100%; }
 /* Hakkımızda */
 .about { background: var(--gradient); color: #fff; padding: 96px 0; }
 .photo { width: 100%; height: 440px; object-fit: cover; border-radius: 32px; display: block; }
-.lead-light { font-size: 18px; color: #E3E3FF; }
+.lead-light { font-size: 18px; color: #D9F2F0; }
 
 /* İletişim */
 .contact { align-items: stretch; gap: 40px; }
@@ -97,7 +97,7 @@ address a { font-weight: 600; }
 .map iframe { width: 100%; height: 100%; min-height: 420px; border: 0; display: block; }
 
 /* Footer */
-.site-footer { background: var(--ink); color: #D6D6F0; font-size: 14px; }
+.site-footer { background: var(--ink); color: #C9E3E6; font-size: 14px; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 32px; padding-bottom: 32px; }
 
 @media (max-width: 640px) {
