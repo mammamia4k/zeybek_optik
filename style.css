@@ -45,6 +45,7 @@ img { max-width: 100%; }
 .hero {
   min-height: 760px; display: flex; flex-direction: column; color: #fff;
   background-image: linear-gradient(90deg, rgba(14,14,44,.82) 0%, rgba(14,14,44,.45) 55%, rgba(14,14,44,.1) 100%), url("images/hero.jpg");
+  background-image: linear-gradient(90deg, rgba(14,14,44,.82) 0%, rgba(14,14,44,.45) 55%, rgba(14,14,44,.1) 100%), image-set(url("images/hero.webp") type("image/webp"), url("images/hero.jpg") type("image/jpeg"));
   background-size: cover; background-position: center;
 }
 .header-inner { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 24px; padding-bottom: 24px; }
@@ -58,6 +59,8 @@ img { max-width: 100%; }
 .nav a:not(.btn):hover { color: var(--yellow); }
 .hero-body { flex: 1; width: 100%; display: flex; align-items: center; padding-top: 48px; padding-bottom: 120px; }
 .hero-text { max-width: 640px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+.hero h1 .pill { display: inline-block; margin-bottom: 24px; font-family: 'Inter', sans-serif; letter-spacing: 0; line-height: 1.4; }
+.h1-main { display: block; }
 .pill { padding: 8px 16px; border-radius: 999px; background: var(--pink); color: #fff; font-size: 14px; font-weight: 600; }
 .hero h1 { font-size: clamp(44px, 7vw, 72px); line-height: 1.02; font-weight: 800; letter-spacing: -0.02em; }
 .hero-lead { font-size: 19px; color: #E8E8FF; max-width: 520px; }
@@ -71,8 +74,11 @@ img { max-width: 100%; }
 .info-card.dark { background: var(--ink); color: #fff; }
 .info-card.dark a { color: #fff; font-size: 20px; font-weight: 600; text-decoration: none; }
 
+.info-title { font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; margin: 0; }
+
 /* Hizmetler */
 .section-head { text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center; margin-bottom: 48px; }
+.section-lead { color: var(--muted); max-width: 620px; font-size: 17px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
 .card { background: var(--bg); border-radius: 28px; padding: 32px 28px; display: flex; flex-direction: column; gap: 14px; transition: transform .2s; }
 .card:hover { transform: translateY(-4px); }
@@ -100,6 +106,7 @@ address a { font-weight: 600; }
 
 /* Footer */
 .site-footer { background: var(--ink); color: #D6D6F0; font-size: 14px; }
+.site-footer a { color: #fff; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 32px; padding-bottom: 32px; }
 
 @media (max-width: 640px) {
